@@ -1,0 +1,6 @@
+Normalization is the process of organising database tables to reduce repeated data.
+1NF means every column holds a single value.
+2NF means 1NF and no column depends on only part of the primary key.
+3NF means 2NF and no non-key column depends on another non-key column.
+
+CORS is a browser rule that controls which origins can call a server.

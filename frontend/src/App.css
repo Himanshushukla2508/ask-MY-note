@@ -1,0 +1,10 @@
+/* App.css: Styling for the chat page */
+body { font-family: sans-serif; background: #f4f4f5; color: #18181b; margin: 0; }
+.chat { max-width: 600px; margin: 0 auto; padding: 16px; }
+.messages { height: 65vh; overflow-y: auto; }
+.message { background: white; padding: 4px 12px; margin: 8px 0; border-radius: 8px; white-space: pre-wrap; }
+.message.user { background: #dbeafe; margin-left: 20%; }
+small { color: #71717a; }
+form { display: flex; gap: 8px; }
+input { flex: 1; padding: 10px; }
+button { padding: 10px 16px; }
